@@ -10,7 +10,6 @@ import org.springframework.web.bind.annotation.*;
 @CrossOrigin(origins = "*")
 @RequestMapping("/api/v1/submissions")
 @RequiredArgsConstructor
-@CrossOrigin(origins = "*")
 public class SubmissionController {
 
     private final ProblemService problemService;
